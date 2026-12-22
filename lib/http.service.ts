@@ -129,7 +129,7 @@ export class HttpService {
     return new Observable<AxiosResponse<T>>(subscriber => {
       const argsCopy = [...args];
       const configIdx = argsCopy.length - 1;
-      const config: AxiosRequestConfig = { ...(argsCopy[configIdx] || {}) };
+      const config: AxiosRequestConfig = { ...argsCopy[configIdx] };
       argsCopy[configIdx] = config;
 
       let cancelSource: CancelTokenSource;
