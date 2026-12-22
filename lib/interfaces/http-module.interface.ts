@@ -23,8 +23,10 @@ export interface HttpModuleOptionsFactory {
 /**
  * @publicApi
  */
-export interface HttpModuleAsyncOptions
-  extends Pick<ModuleMetadata, 'imports'> {
+export interface HttpModuleAsyncOptions extends Pick<
+  ModuleMetadata,
+  'imports'
+> {
   useExisting?: Type<HttpModuleOptionsFactory>;
   useClass?: Type<HttpModuleOptionsFactory>;
   useFactory?: (
