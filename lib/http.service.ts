@@ -144,7 +144,6 @@ export class HttpService {
           subscriber.complete();
         })
         .catch(err => {
-          console.log("==>", err)
           subscriber.error(err);
         });
       return () => {
